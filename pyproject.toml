@@ -1,0 +1,36 @@
+[project]
+name = "times-tables"
+version = "0.1.0"
+description = "Mobile & Desktop Times Table PDF Worksheet Generator"
+readme = "README.md"
+authors = [
+    { name = "Gary", email = "baited@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "flet>=1.2.3",
+    "fpdf2>=2.9.0",
+]
+
+[dependency-groups]
+dev = [
+    "flet-cli>=1.2.3",
+]
+
+[project.scripts]
+main = "times_tables:run"
+times-tables = "times_tables:run"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.flet]
+org = "com.gary"
+product = "Times Tables"
+company = "Gary"
+copyright = "Copyright (C) 2026 by Gary"
+
+[tool.flet.app]
+path = "src"
+module = "times_tables"
